@@ -1,0 +1,1107 @@
+{
+ "checks": {
+  "frontur": {
+   "rows_raw": 3024759,
+   "duplicate_ids_within_month": 0,
+   "missing_weight": 0,
+   "missing_residence": 2,
+   "rows_clean": 3024759,
+   "unmapped_codes": {
+    "tipo_viajero": 0,
+    "via_acceso": 0,
+    "destino": 0,
+    "alojamiento": 0,
+    "motivo": 0,
+    "paquete": 0,
+    "duracion": 0
+   }
+  },
+  "egatur": {
+   "rows_raw": 312558,
+   "duplicate_ids_within_month": 0,
+   "dropped_missing_or_zero_weight_or_spend": 0,
+   "rows_clean": 312558
+  },
+  "frontur_files": 46
+ },
+ "volumen": [
+  {
+   "region": "País Vasco",
+   "year": 2023,
+   "turistas_ene_oct": 1725386.26,
+   "muestra_ene_oct": 9976,
+   "turistas_anual": 2002173.38,
+   "muestra_anual": 11352.0,
+   "negocios_ene_oct": 227495.75,
+   "muestra_negocios_ene_oct": 1188,
+   "negocios_anual": 257742.46,
+   "turistas_ene_oct_var_pct": NaN,
+   "negocios_ene_oct_var_pct": NaN,
+   "cuota_negocios_ene_oct_pct": 13.19
+  },
+  {
+   "region": "País Vasco",
+   "year": 2024,
+   "turistas_ene_oct": 1887479.19,
+   "muestra_ene_oct": 8139,
+   "turistas_anual": 2148737.49,
+   "muestra_anual": 9344.0,
+   "negocios_ene_oct": 189573.2,
+   "muestra_negocios_ene_oct": 999,
+   "negocios_anual": 222464.76,
+   "turistas_ene_oct_var_pct": 9.39,
+   "negocios_ene_oct_var_pct": -16.67,
+   "cuota_negocios_ene_oct_pct": 10.04
+  },
+  {
+   "region": "País Vasco",
+   "year": 2025,
+   "turistas_ene_oct": 1870509.54,
+   "muestra_ene_oct": 9476,
+   "turistas_anual": 2127909.71,
+   "muestra_anual": 10876.0,
+   "negocios_ene_oct": 220022.32,
+   "muestra_negocios_ene_oct": 1158,
+   "negocios_anual": 255139.54,
+   "turistas_ene_oct_var_pct": -0.9,
+   "negocios_ene_oct_var_pct": 16.06,
+   "cuota_negocios_ene_oct_pct": 11.76
+  },
+  {
+   "region": "País Vasco",
+   "year": 2026,
+   "turistas_ene_oct": 2061243.05,
+   "muestra_ene_oct": 8682,
+   "turistas_anual": NaN,
+   "muestra_anual": NaN,
+   "negocios_ene_oct": 188970.89,
+   "muestra_negocios_ene_oct": 844,
+   "negocios_anual": NaN,
+   "turistas_ene_oct_var_pct": 10.2,
+   "negocios_ene_oct_var_pct": -14.11,
+   "cuota_negocios_ene_oct_pct": 9.17
+  },
+  {
+   "region": "Comunitat Valenciana",
+   "year": 2023,
+   "turistas_ene_oct": 9108213.57,
+   "muestra_ene_oct": 65596,
+   "turistas_anual": 10474167.0,
+   "muestra_anual": 75129.0,
+   "negocios_ene_oct": 337560.54,
+   "muestra_negocios_ene_oct": 2666,
+   "negocios_anual": 400817.13,
+   "turistas_ene_oct_var_pct": NaN,
+   "negocios_ene_oct_var_pct": NaN,
+   "cuota_negocios_ene_oct_pct": 3.71
+  },
+  {
+   "region": "Comunitat Valenciana",
+   "year": 2024,
+   "turistas_ene_oct": 10567919.96,
+   "muestra_ene_oct": 60251,
+   "turistas_anual": 11914970.26,
+   "muestra_anual": 69019.0,
+   "negocios_ene_oct": 408270.69,
+   "muestra_negocios_ene_oct": 2559,
+   "negocios_anual": 456214.74,
+   "turistas_ene_oct_var_pct": 16.03,
+   "negocios_ene_oct_var_pct": 20.95,
+   "cuota_negocios_ene_oct_pct": 3.86
+  },
+  {
+   "region": "Comunitat Valenciana",
+   "year": 2025,
+   "turistas_ene_oct": 10938734.44,
+   "muestra_ene_oct": 65104,
+   "turistas_anual": 12413951.73,
+   "muestra_anual": 73674.0,
+   "negocios_ene_oct": 381351.15,
+   "muestra_negocios_ene_oct": 2474,
+   "negocios_anual": 461430.25,
+   "turistas_ene_oct_var_pct": 3.51,
+   "negocios_ene_oct_var_pct": -6.59,
+   "cuota_negocios_ene_oct_pct": 3.49
+  },
+  {
+   "region": "Comunitat Valenciana",
+   "year": 2026,
+   "turistas_ene_oct": 11954964.97,
+   "muestra_ene_oct": 58238,
+   "turistas_anual": NaN,
+   "muestra_anual": NaN,
+   "negocios_ene_oct": 454270.42,
+   "muestra_negocios_ene_oct": 2615,
+   "negocios_anual": NaN,
+   "turistas_ene_oct_var_pct": 9.29,
+   "negocios_ene_oct_var_pct": 19.12,
+   "cuota_negocios_ene_oct_pct": 3.8
+  },
+  {
+   "region": "España",
+   "year": 2023,
+   "turistas_ene_oct": 74824466.57,
+   "muestra_ene_oct": 571649,
+   "turistas_anual": 85169049.97,
+   "muestra_anual": 648893.0,
+   "negocios_ene_oct": 4110441.72,
+   "muestra_negocios_ene_oct": 30504,
+   "negocios_anual": 4825898.23,
+   "turistas_ene_oct_var_pct": NaN,
+   "negocios_ene_oct_var_pct": NaN,
+   "cuota_negocios_ene_oct_pct": 5.49
+  },
+  {
+   "region": "España",
+   "year": 2024,
+   "turistas_ene_oct": 82824702.96,
+   "muestra_ene_oct": 543201,
+   "turistas_anual": 93759296.85,
+   "muestra_anual": 620668.0,
+   "negocios_ene_oct": 4397449.62,
+   "muestra_negocios_ene_oct": 26927,
+   "negocios_anual": 5148451.75,
+   "turistas_ene_oct_var_pct": 10.69,
+   "negocios_ene_oct_var_pct": 6.98,
+   "cuota_negocios_ene_oct_pct": 5.31
+  },
+  {
+   "region": "España",
+   "year": 2025,
+   "turistas_ene_oct": 85751634.12,
+   "muestra_ene_oct": 570076,
+   "turistas_anual": 96803893.76,
+   "muestra_anual": 646803.0,
+   "negocios_ene_oct": 4271444.49,
+   "muestra_negocios_ene_oct": 26918,
+   "negocios_anual": 4995234.64,
+   "turistas_ene_oct_var_pct": 3.53,
+   "negocios_ene_oct_var_pct": -2.87,
+   "cuota_negocios_ene_oct_pct": 4.98
+  },
+  {
+   "region": "España",
+   "year": 2026,
+   "turistas_ene_oct": 89973260.65,
+   "muestra_ene_oct": 539932,
+   "turistas_anual": NaN,
+   "muestra_anual": NaN,
+   "negocios_ene_oct": 4443334.06,
+   "muestra_negocios_ene_oct": 25473,
+   "negocios_anual": NaN,
+   "turistas_ene_oct_var_pct": 4.92,
+   "negocios_ene_oct_var_pct": 4.02,
+   "cuota_negocios_ene_oct_pct": 4.94
+  }
+ ],
+ "perfil": {
+  "País Vasco": {
+   "pais_residencia": {
+    "2023": {
+     "Alemania": 6.75,
+     "América (sin EE. UU.)": 3.61,
+     "Bélgica": 4.05,
+     "Estados Unidos": 5.19,
+     "Francia": 38.03,
+     "Irlanda": 2.83,
+     "Italia": 3.22,
+     "Países Bajos": 5.84,
+     "Países nórdicos": 3.38,
+     "Portugal": 5.23,
+     "Reino Unido": 6.78,
+     "Resto de Europa": 6.41,
+     "Resto del mundo": 6.03,
+     "Suiza": 2.65
+    },
+    "2024": {
+     "Alemania": 5.71,
+     "América (sin EE. UU.)": 3.62,
+     "Bélgica": 3.85,
+     "Estados Unidos": 3.74,
+     "Francia": 42.75,
+     "Irlanda": 1.78,
+     "Italia": 3.55,
+     "Países Bajos": 7.98,
+     "Países nórdicos": 3.42,
+     "Portugal": 5.29,
+     "Reino Unido": 6.06,
+     "Resto de Europa": 6.25,
+     "Resto del mundo": 4.6,
+     "Suiza": 1.39
+    },
+    "2025": {
+     "Alemania": 9.77,
+     "América (sin EE. UU.)": 4.06,
+     "Bélgica": 3.32,
+     "Estados Unidos": 3.85,
+     "Francia": 37.17,
+     "Irlanda": 2.02,
+     "Italia": 5.42,
+     "Países Bajos": 6.2,
+     "Países nórdicos": 3.29,
+     "Portugal": 3.96,
+     "Reino Unido": 9.14,
+     "Resto de Europa": 6.29,
+     "Resto del mundo": 4.25,
+     "Suiza": 1.26
+    },
+    "2026": {
+     "Alemania": 8.07,
+     "América (sin EE. UU.)": 3.66,
+     "Bélgica": 3.18,
+     "Estados Unidos": 5.51,
+     "Francia": 36.96,
+     "Irlanda": 2.6,
+     "Italia": 4.54,
+     "Países Bajos": 4.19,
+     "Países nórdicos": 3.18,
+     "Portugal": 4.83,
+     "Reino Unido": 7.33,
+     "Resto de Europa": 9.45,
+     "Resto del mundo": 3.96,
+     "Suiza": 2.53
+    }
+   },
+   "motivo": {
+    "2023": {
+     "Ocio y vacaciones": 72.82,
+     "Negocios": 13.19,
+     "Personal (salud, familia)": 7.47,
+     "Otros motivos": 5.75,
+     "Estudios": 0.77
+    },
+    "2024": {
+     "Ocio y vacaciones": 75.69,
+     "Negocios": 10.04,
+     "Personal (salud, familia)": 6.87,
+     "Otros motivos": 5.66,
+     "Estudios": 1.73
+    },
+    "2025": {
+     "Ocio y vacaciones": 74.57,
+     "Negocios": 11.76,
+     "Personal (salud, familia)": 7.12,
+     "Otros motivos": 5.75,
+     "Estudios": 0.8
+    },
+    "2026": {
+     "Ocio y vacaciones": 77.1,
+     "Negocios": 9.17,
+     "Personal (salud, familia)": 8.07,
+     "Otros motivos": 4.74,
+     "Estudios": 0.93
+    }
+   },
+   "alojamiento": {
+    "2023": {
+     "Camping": 8.33,
+     "Casa rural": 0.73,
+     "Crucero": 0.05,
+     "Hoteles y similares": 75.41,
+     "Otro alojamiento de mercado": 0.14,
+     "Otro alojamiento no de mercado": 4.7,
+     "Vivienda de alquiler": 3.78,
+     "Vivienda de familiares o amigos": 6.35,
+     "Vivienda en propiedad": 0.49
+    },
+    "2024": {
+     "Camping": 8.09,
+     "Casa rural": 0.77,
+     "Crucero": 0.04,
+     "Hoteles y similares": 73.89,
+     "Otro alojamiento de mercado": 0.38,
+     "Otro alojamiento no de mercado": 5.23,
+     "Vivienda de alquiler": 5.1,
+     "Vivienda de familiares o amigos": 6.2,
+     "Vivienda en propiedad": 0.3
+    },
+    "2025": {
+     "Camping": 7.84,
+     "Casa rural": 0.53,
+     "Crucero": 0.0,
+     "Hoteles y similares": 73.46,
+     "Otro alojamiento de mercado": 0.52,
+     "Otro alojamiento no de mercado": 4.24,
+     "Vivienda de alquiler": 6.39,
+     "Vivienda de familiares o amigos": 6.46,
+     "Vivienda en propiedad": 0.57
+    },
+    "2026": {
+     "Camping": 7.17,
+     "Casa rural": 0.45,
+     "Crucero": 0.0,
+     "Hoteles y similares": 68.86,
+     "Otro alojamiento de mercado": 0.54,
+     "Otro alojamiento no de mercado": 7.51,
+     "Vivienda de alquiler": 7.89,
+     "Vivienda de familiares o amigos": 7.12,
+     "Vivienda en propiedad": 0.45
+    }
+   },
+   "duracion": {
+    "2023": {
+     "2-3 noches": 31.32,
+     "4-7 noches": 29.79,
+     "1 noche": 25.39,
+     "8-15 noches": 9.97,
+     "Más de 15 noches": 3.52
+    },
+    "2024": {
+     "2-3 noches": 31.28,
+     "4-7 noches": 30.09,
+     "1 noche": 25.35,
+     "8-15 noches": 10.14,
+     "Más de 15 noches": 3.14
+    },
+    "2025": {
+     "2-3 noches": 35.26,
+     "4-7 noches": 29.54,
+     "1 noche": 22.78,
+     "8-15 noches": 9.21,
+     "Más de 15 noches": 3.21
+    },
+    "2026": {
+     "2-3 noches": 35.2,
+     "4-7 noches": 30.94,
+     "1 noche": 20.09,
+     "8-15 noches": 9.99,
+     "Más de 15 noches": 3.77
+    }
+   },
+   "via_acceso": {
+    "2023": {
+     "Carretera": 54.59,
+     "Aeropuerto": 44.18,
+     "Puerto": 1.19,
+     "Tren": 0.04
+    },
+    "2024": {
+     "Carretera": 56.56,
+     "Aeropuerto": 42.51,
+     "Puerto": 0.82,
+     "Tren": 0.12
+    },
+    "2025": {
+     "Carretera": 51.39,
+     "Aeropuerto": 47.06,
+     "Puerto": 1.48,
+     "Tren": 0.08
+    },
+    "2026": {
+     "Carretera": 50.64,
+     "Aeropuerto": 48.17,
+     "Puerto": 1.16,
+     "Tren": 0.04
+    }
+   },
+   "paquete": {
+    "2023": {
+     "Sin paquete turístico": 96.83,
+     "Con paquete turístico": 3.17
+    },
+    "2024": {
+     "Sin paquete turístico": 96.98,
+     "Con paquete turístico": 3.02
+    },
+    "2025": {
+     "Sin paquete turístico": 97.15,
+     "Con paquete turístico": 2.85
+    },
+    "2026": {
+     "Sin paquete turístico": 96.69,
+     "Con paquete turístico": 3.31
+    }
+   }
+  },
+  "Comunitat Valenciana": {
+   "pais_residencia": {
+    "2023": {
+     "Alemania": 7.0,
+     "América (sin EE. UU.)": 1.64,
+     "Bélgica": 6.42,
+     "Estados Unidos": 1.37,
+     "Francia": 18.69,
+     "Irlanda": 2.92,
+     "Italia": 5.39,
+     "Países Bajos": 7.53,
+     "Países nórdicos": 8.49,
+     "Portugal": 1.16,
+     "Reino Unido": 25.45,
+     "Resto de Europa": 7.74,
+     "Resto del mundo": 2.54,
+     "Suiza": 3.66
+    },
+    "2024": {
+     "Alemania": 6.53,
+     "América (sin EE. UU.)": 1.97,
+     "Bélgica": 5.85,
+     "Estados Unidos": 1.21,
+     "Francia": 18.64,
+     "Irlanda": 2.68,
+     "Italia": 5.06,
+     "Países Bajos": 7.75,
+     "Países nórdicos": 8.75,
+     "Portugal": 1.41,
+     "Reino Unido": 24.5,
+     "Resto de Europa": 9.64,
+     "Resto del mundo": 2.36,
+     "Suiza": 3.65
+    },
+    "2025": {
+     "Alemania": 6.4,
+     "América (sin EE. UU.)": 1.91,
+     "Bélgica": 5.6,
+     "Estados Unidos": 1.51,
+     "Francia": 16.91,
+     "Irlanda": 2.89,
+     "Italia": 5.76,
+     "Países Bajos": 8.07,
+     "Países nórdicos": 8.26,
+     "Portugal": 1.61,
+     "Reino Unido": 24.48,
+     "Resto de Europa": 10.64,
+     "Resto del mundo": 3.03,
+     "Suiza": 2.94
+    },
+    "2026": {
+     "Alemania": 5.94,
+     "América (sin EE. UU.)": 2.1,
+     "Bélgica": 5.39,
+     "Estados Unidos": 1.81,
+     "Francia": 15.56,
+     "Irlanda": 2.79,
+     "Italia": 6.32,
+     "Países Bajos": 7.97,
+     "Países nórdicos": 7.54,
+     "Portugal": 1.91,
+     "Reino Unido": 24.24,
+     "Resto de Europa": 12.24,
+     "Resto del mundo": 3.16,
+     "Suiza": 3.05
+    }
+   },
+   "motivo": {
+    "2023": {
+     "Estudios": 2.01,
+     "Negocios": 3.71,
+     "Ocio y vacaciones": 85.98,
+     "Otros motivos": 1.63,
+     "Personal (salud, familia)": 6.68
+    },
+    "2024": {
+     "Estudios": 2.32,
+     "Negocios": 3.86,
+     "Ocio y vacaciones": 84.77,
+     "Otros motivos": 1.27,
+     "Personal (salud, familia)": 7.77
+    },
+    "2025": {
+     "Estudios": 1.21,
+     "Negocios": 3.49,
+     "Ocio y vacaciones": 86.22,
+     "Otros motivos": 1.41,
+     "Personal (salud, familia)": 7.67
+    },
+    "2026": {
+     "Estudios": 1.69,
+     "Negocios": 3.8,
+     "Ocio y vacaciones": 84.91,
+     "Otros motivos": 1.46,
+     "Personal (salud, familia)": 8.14
+    }
+   },
+   "alojamiento": {
+    "2023": {
+     "Camping": 1.87,
+     "Casa rural": 0.1,
+     "Crucero": 0.03,
+     "Hoteles y similares": 41.26,
+     "Otro alojamiento de mercado": 0.48,
+     "Otro alojamiento no de mercado": 1.02,
+     "Vivienda de alquiler": 16.64,
+     "Vivienda de familiares o amigos": 21.84,
+     "Vivienda en propiedad": 16.76
+    },
+    "2024": {
+     "Camping": 1.98,
+     "Casa rural": 0.08,
+     "Crucero": 0.02,
+     "Hoteles y similares": 39.5,
+     "Otro alojamiento de mercado": 0.31,
+     "Otro alojamiento no de mercado": 2.08,
+     "Vivienda de alquiler": 18.92,
+     "Vivienda de familiares o amigos": 21.21,
+     "Vivienda en propiedad": 15.91
+    },
+    "2025": {
+     "Camping": 2.08,
+     "Casa rural": 0.11,
+     "Crucero": 0.03,
+     "Hoteles y similares": 39.36,
+     "Otro alojamiento de mercado": 0.18,
+     "Otro alojamiento no de mercado": 1.12,
+     "Vivienda de alquiler": 19.67,
+     "Vivienda de familiares o amigos": 21.28,
+     "Vivienda en propiedad": 16.16
+    },
+    "2026": {
+     "Camping": 1.75,
+     "Casa rural": 0.16,
+     "Crucero": 0.04,
+     "Hoteles y similares": 38.58,
+     "Otro alojamiento de mercado": 0.19,
+     "Otro alojamiento no de mercado": 1.02,
+     "Vivienda de alquiler": 19.56,
+     "Vivienda de familiares o amigos": 21.17,
+     "Vivienda en propiedad": 17.54
+    }
+   },
+   "duracion": {
+    "2023": {
+     "4-7 noches": 44.75,
+     "8-15 noches": 26.69,
+     "2-3 noches": 14.36,
+     "Más de 15 noches": 12.61,
+     "1 noche": 1.59
+    },
+    "2024": {
+     "4-7 noches": 45.97,
+     "8-15 noches": 26.12,
+     "2-3 noches": 14.45,
+     "Más de 15 noches": 12.11,
+     "1 noche": 1.36
+    },
+    "2025": {
+     "4-7 noches": 45.71,
+     "8-15 noches": 24.09,
+     "2-3 noches": 17.03,
+     "Más de 15 noches": 11.63,
+     "1 noche": 1.53
+    },
+    "2026": {
+     "4-7 noches": 46.76,
+     "8-15 noches": 23.37,
+     "2-3 noches": 16.65,
+     "Más de 15 noches": 11.65,
+     "1 noche": 1.57
+    }
+   },
+   "via_acceso": {
+    "2023": {
+     "Aeropuerto": 77.21,
+     "Carretera": 21.44,
+     "Puerto": 1.24,
+     "Tren": 0.12
+    },
+    "2024": {
+     "Aeropuerto": 76.97,
+     "Carretera": 21.87,
+     "Puerto": 1.08,
+     "Tren": 0.08
+    },
+    "2025": {
+     "Aeropuerto": 80.75,
+     "Carretera": 18.17,
+     "Puerto": 0.99,
+     "Tren": 0.09
+    },
+    "2026": {
+     "Aeropuerto": 82.41,
+     "Carretera": 16.29,
+     "Puerto": 1.22,
+     "Tren": 0.09
+    }
+   },
+   "paquete": {
+    "2023": {
+     "Sin paquete turístico": 87.41,
+     "Con paquete turístico": 12.59
+    },
+    "2024": {
+     "Sin paquete turístico": 87.01,
+     "Con paquete turístico": 12.99
+    },
+    "2025": {
+     "Sin paquete turístico": 87.59,
+     "Con paquete turístico": 12.41
+    },
+    "2026": {
+     "Sin paquete turístico": 89.04,
+     "Con paquete turístico": 10.96
+    }
+   }
+  },
+  "España": {
+   "pais_residencia": {
+    "2023": {
+     "Alemania": 13.1,
+     "América (sin EE. UU.)": 5.38,
+     "Bélgica": 3.21,
+     "Estados Unidos": 4.51,
+     "Francia": 13.78,
+     "Irlanda": 2.95,
+     "Italia": 5.61,
+     "Países Bajos": 5.19,
+     "Países nórdicos": 5.41,
+     "Portugal": 3.24,
+     "Reino Unido": 20.58,
+     "Resto de Europa": 9.14,
+     "Resto del mundo": 5.52,
+     "Suiza": 2.38
+    },
+    "2024": {
+     "Alemania": 12.88,
+     "América (sin EE. UU.)": 5.38,
+     "Bélgica": 3.31,
+     "Estados Unidos": 4.57,
+     "Francia": 13.76,
+     "Irlanda": 2.99,
+     "Italia": 5.74,
+     "Países Bajos": 5.21,
+     "Países nórdicos": 5.27,
+     "Portugal": 3.12,
+     "Reino Unido": 19.9,
+     "Resto de Europa": 9.62,
+     "Resto del mundo": 5.95,
+     "Suiza": 2.31
+    },
+    "2025": {
+     "Alemania": 12.58,
+     "América (sin EE. UU.)": 5.44,
+     "Bélgica": 3.18,
+     "Estados Unidos": 4.6,
+     "Francia": 13.26,
+     "Irlanda": 3.18,
+     "Italia": 5.79,
+     "Países Bajos": 5.25,
+     "Países nórdicos": 5.12,
+     "Portugal": 3.48,
+     "Reino Unido": 19.99,
+     "Resto de Europa": 9.88,
+     "Resto del mundo": 5.93,
+     "Suiza": 2.33
+    },
+    "2026": {
+     "Alemania": 12.04,
+     "América (sin EE. UU.)": 5.73,
+     "Bélgica": 3.1,
+     "Estados Unidos": 4.84,
+     "Francia": 12.69,
+     "Irlanda": 2.99,
+     "Italia": 6.0,
+     "Países Bajos": 5.13,
+     "Países nórdicos": 4.89,
+     "Portugal": 3.53,
+     "Reino Unido": 20.14,
+     "Resto de Europa": 10.65,
+     "Resto del mundo": 5.9,
+     "Suiza": 2.39
+    }
+   },
+   "motivo": {
+    "2023": {
+     "Estudios": 0.97,
+     "Negocios": 5.49,
+     "Ocio y vacaciones": 87.43,
+     "Otros motivos": 2.07,
+     "Personal (salud, familia)": 4.04
+    },
+    "2024": {
+     "Estudios": 1.2,
+     "Negocios": 5.31,
+     "Ocio y vacaciones": 87.13,
+     "Otros motivos": 1.86,
+     "Personal (salud, familia)": 4.49
+    },
+    "2025": {
+     "Estudios": 0.95,
+     "Negocios": 4.98,
+     "Ocio y vacaciones": 86.96,
+     "Otros motivos": 2.1,
+     "Personal (salud, familia)": 5.01
+    },
+    "2026": {
+     "Estudios": 1.15,
+     "Negocios": 4.94,
+     "Ocio y vacaciones": 86.63,
+     "Otros motivos": 2.02,
+     "Personal (salud, familia)": 5.26
+    }
+   },
+   "alojamiento": {
+    "2023": {
+     "Camping": 2.5,
+     "Casa rural": 0.56,
+     "Crucero": 0.46,
+     "Hoteles y similares": 68.29,
+     "Otro alojamiento de mercado": 0.96,
+     "Otro alojamiento no de mercado": 1.04,
+     "Vivienda de alquiler": 10.58,
+     "Vivienda de familiares o amigos": 10.16,
+     "Vivienda en propiedad": 5.45
+    },
+    "2024": {
+     "Camping": 2.37,
+     "Casa rural": 0.49,
+     "Crucero": 0.39,
+     "Hoteles y similares": 67.23,
+     "Otro alojamiento de mercado": 1.02,
+     "Otro alojamiento no de mercado": 1.16,
+     "Vivienda de alquiler": 12.03,
+     "Vivienda de familiares o amigos": 10.28,
+     "Vivienda en propiedad": 5.04
+    },
+    "2025": {
+     "Camping": 2.48,
+     "Casa rural": 0.49,
+     "Crucero": 0.49,
+     "Hoteles y similares": 66.17,
+     "Otro alojamiento de mercado": 0.98,
+     "Otro alojamiento no de mercado": 1.27,
+     "Vivienda de alquiler": 12.28,
+     "Vivienda de familiares o amigos": 10.58,
+     "Vivienda en propiedad": 5.26
+    },
+    "2026": {
+     "Camping": 2.29,
+     "Casa rural": 0.4,
+     "Crucero": 0.52,
+     "Hoteles y similares": 65.76,
+     "Otro alojamiento de mercado": 0.88,
+     "Otro alojamiento no de mercado": 1.42,
+     "Vivienda de alquiler": 12.83,
+     "Vivienda de familiares o amigos": 10.34,
+     "Vivienda en propiedad": 5.55
+    }
+   },
+   "duracion": {
+    "2023": {
+     "1 noche": 5.02,
+     "2-3 noches": 18.04,
+     "4-7 noches": 48.56,
+     "8-15 noches": 21.83,
+     "Más de 15 noches": 6.55
+    },
+    "2024": {
+     "1 noche": 5.02,
+     "2-3 noches": 18.63,
+     "4-7 noches": 48.94,
+     "8-15 noches": 21.19,
+     "Más de 15 noches": 6.22
+    },
+    "2025": {
+     "1 noche": 4.94,
+     "2-3 noches": 19.18,
+     "4-7 noches": 48.9,
+     "8-15 noches": 20.83,
+     "Más de 15 noches": 6.15
+    },
+    "2026": {
+     "1 noche": 5.04,
+     "2-3 noches": 19.75,
+     "4-7 noches": 49.71,
+     "8-15 noches": 19.65,
+     "Más de 15 noches": 5.85
+    }
+   },
+   "via_acceso": {
+    "2023": {
+     "Aeropuerto": 81.84,
+     "Carretera": 15.62,
+     "Puerto": 2.16,
+     "Tren": 0.38
+    },
+    "2024": {
+     "Aeropuerto": 82.36,
+     "Carretera": 14.98,
+     "Puerto": 2.36,
+     "Tren": 0.29
+    },
+    "2025": {
+     "Aeropuerto": 83.25,
+     "Carretera": 14.34,
+     "Puerto": 1.94,
+     "Tren": 0.46
+    },
+    "2026": {
+     "Aeropuerto": 83.01,
+     "Carretera": 14.02,
+     "Puerto": 2.58,
+     "Tren": 0.39
+    }
+   },
+   "paquete": {
+    "2023": {
+     "Sin paquete turístico": 74.52,
+     "Con paquete turístico": 25.48
+    },
+    "2024": {
+     "Sin paquete turístico": 74.6,
+     "Con paquete turístico": 25.4
+    },
+    "2025": {
+     "Sin paquete turístico": 75.02,
+     "Con paquete turístico": 24.98
+    },
+    "2026": {
+     "Sin paquete turístico": 74.72,
+     "Con paquete turístico": 25.28
+    }
+   }
+  }
+ },
+ "gasto": [
+  {
+   "region": "País Vasco",
+   "year": 2023,
+   "muestra": 1451,
+   "gasto_total_meur": 1579.53,
+   "gasto_medio_persona_eur": 1135.11,
+   "gasto_medio_diario_eur": 239.31,
+   "estancia_media_noches": 4.74,
+   "muestra_negocios": 222,
+   "gasto_medio_persona_negocios_eur": 1418.07,
+   "estancia_media_negocios_noches": 3.93,
+   "gasto_medio_diario_negocios_eur": 360.46,
+   "muestra_ocio": 816,
+   "gasto_medio_persona_ocio_eur": 1025.85,
+   "estancia_media_ocio_noches": 3.93,
+   "gasto_medio_diario_ocio_eur": 261.17,
+   "gasto_total_meur_var_pct": NaN,
+   "gasto_medio_persona_eur_var_pct": NaN,
+   "gasto_medio_diario_eur_var_pct": NaN,
+   "estancia_media_noches_var_pct": NaN
+  },
+  {
+   "region": "País Vasco",
+   "year": 2024,
+   "muestra": 1228,
+   "gasto_total_meur": 1600.47,
+   "gasto_medio_persona_eur": 1047.75,
+   "gasto_medio_diario_eur": 224.66,
+   "estancia_media_noches": 4.66,
+   "muestra_negocios": 167,
+   "gasto_medio_persona_negocios_eur": 1415.4,
+   "estancia_media_negocios_noches": 4.55,
+   "gasto_medio_diario_negocios_eur": 310.75,
+   "muestra_ocio": 699,
+   "gasto_medio_persona_ocio_eur": 915.03,
+   "estancia_media_ocio_noches": 3.61,
+   "gasto_medio_diario_ocio_eur": 253.47,
+   "gasto_total_meur_var_pct": 1.33,
+   "gasto_medio_persona_eur_var_pct": -7.7,
+   "gasto_medio_diario_eur_var_pct": -6.12,
+   "estancia_media_noches_var_pct": -1.68
+  },
+  {
+   "region": "País Vasco",
+   "year": 2025,
+   "muestra": 1246,
+   "gasto_total_meur": 1838.18,
+   "gasto_medio_persona_eur": 1181.71,
+   "gasto_medio_diario_eur": 264.36,
+   "estancia_media_noches": 4.47,
+   "muestra_negocios": 162,
+   "gasto_medio_persona_negocios_eur": 1285.1,
+   "estancia_media_negocios_noches": 3.31,
+   "gasto_medio_diario_negocios_eur": 388.11,
+   "muestra_ocio": 749,
+   "gasto_medio_persona_ocio_eur": 1116.35,
+   "estancia_media_ocio_noches": 3.98,
+   "gasto_medio_diario_ocio_eur": 280.65,
+   "gasto_total_meur_var_pct": 14.85,
+   "gasto_medio_persona_eur_var_pct": 12.79,
+   "gasto_medio_diario_eur_var_pct": 17.67,
+   "estancia_media_noches_var_pct": -4.15
+  },
+  {
+   "region": "País Vasco",
+   "year": 2026,
+   "muestra": 1468,
+   "gasto_total_meur": 2329.15,
+   "gasto_medio_persona_eur": 1306.13,
+   "gasto_medio_diario_eur": 251.62,
+   "estancia_media_noches": 5.19,
+   "muestra_negocios": 163,
+   "gasto_medio_persona_negocios_eur": 2123.67,
+   "estancia_media_negocios_noches": 8.08,
+   "gasto_medio_diario_negocios_eur": 262.88,
+   "muestra_ocio": 913,
+   "gasto_medio_persona_ocio_eur": 1110.03,
+   "estancia_media_ocio_noches": 3.77,
+   "gasto_medio_diario_ocio_eur": 294.26,
+   "gasto_total_meur_var_pct": 26.71,
+   "gasto_medio_persona_eur_var_pct": 10.53,
+   "gasto_medio_diario_eur_var_pct": -4.82,
+   "estancia_media_noches_var_pct": 16.13
+  },
+  {
+   "region": "Comunitat Valenciana",
+   "year": 2023,
+   "muestra": 8833,
+   "gasto_total_meur": 10580.74,
+   "gasto_medio_persona_eur": 1211.14,
+   "gasto_medio_diario_eur": 129.72,
+   "estancia_media_noches": 9.34,
+   "muestra_negocios": 416,
+   "gasto_medio_persona_negocios_eur": 1300.67,
+   "estancia_media_negocios_noches": 5.96,
+   "gasto_medio_diario_negocios_eur": 218.06,
+   "muestra_ocio": 6076,
+   "gasto_medio_persona_ocio_eur": 1203.54,
+   "estancia_media_ocio_noches": 9.28,
+   "gasto_medio_diario_ocio_eur": 129.73,
+   "gasto_total_meur_var_pct": NaN,
+   "gasto_medio_persona_eur_var_pct": NaN,
+   "gasto_medio_diario_eur_var_pct": NaN,
+   "estancia_media_noches_var_pct": NaN
+  },
+  {
+   "region": "Comunitat Valenciana",
+   "year": 2024,
+   "muestra": 8661,
+   "gasto_total_meur": 13055.46,
+   "gasto_medio_persona_eur": 1275.71,
+   "gasto_medio_diario_eur": 135.04,
+   "estancia_media_noches": 9.45,
+   "muestra_negocios": 394,
+   "gasto_medio_persona_negocios_eur": 1310.03,
+   "estancia_media_negocios_noches": 6.16,
+   "gasto_medio_diario_negocios_eur": 212.52,
+   "muestra_ocio": 6216,
+   "gasto_medio_persona_ocio_eur": 1264.35,
+   "estancia_media_ocio_noches": 9.17,
+   "gasto_medio_diario_ocio_eur": 137.8,
+   "gasto_total_meur_var_pct": 23.39,
+   "gasto_medio_persona_eur_var_pct": 5.33,
+   "gasto_medio_diario_eur_var_pct": 4.1,
+   "estancia_media_noches_var_pct": 1.18
+  },
+  {
+   "region": "Comunitat Valenciana",
+   "year": 2025,
+   "muestra": 9237,
+   "gasto_total_meur": 13879.42,
+   "gasto_medio_persona_eur": 1308.38,
+   "gasto_medio_diario_eur": 144.04,
+   "estancia_media_noches": 9.08,
+   "muestra_negocios": 377,
+   "gasto_medio_persona_negocios_eur": 1473.45,
+   "estancia_media_negocios_noches": 8.24,
+   "gasto_medio_diario_negocios_eur": 178.78,
+   "muestra_ocio": 6622,
+   "gasto_medio_persona_ocio_eur": 1298.68,
+   "estancia_media_ocio_noches": 8.93,
+   "gasto_medio_diario_ocio_eur": 145.47,
+   "gasto_total_meur_var_pct": 6.31,
+   "gasto_medio_persona_eur_var_pct": 2.56,
+   "gasto_medio_diario_eur_var_pct": 6.66,
+   "estancia_media_noches_var_pct": -3.84
+  },
+  {
+   "region": "Comunitat Valenciana",
+   "year": 2026,
+   "muestra": 8804,
+   "gasto_total_meur": 15347.29,
+   "gasto_medio_persona_eur": 1323.76,
+   "gasto_medio_diario_eur": 143.07,
+   "estancia_media_noches": 9.25,
+   "muestra_negocios": 411,
+   "gasto_medio_persona_negocios_eur": 1584.83,
+   "estancia_media_negocios_noches": 7.47,
+   "gasto_medio_diario_negocios_eur": 212.05,
+   "muestra_ocio": 6476,
+   "gasto_medio_persona_ocio_eur": 1315.3,
+   "estancia_media_ocio_noches": 9.12,
+   "gasto_medio_diario_ocio_eur": 144.16,
+   "gasto_total_meur_var_pct": 10.58,
+   "gasto_medio_persona_eur_var_pct": 1.18,
+   "gasto_medio_diario_eur_var_pct": -0.67,
+   "estancia_media_noches_var_pct": 1.86
+  },
+  {
+   "region": "España",
+   "year": 2023,
+   "muestra": 67370,
+   "gasto_total_meur": 90536.06,
+   "gasto_medio_persona_eur": 1288.86,
+   "gasto_medio_diario_eur": 177.62,
+   "estancia_media_noches": 7.26,
+   "muestra_negocios": 4833,
+   "gasto_medio_persona_negocios_eur": 1311.15,
+   "estancia_media_negocios_noches": 5.77,
+   "gasto_medio_diario_negocios_eur": 227.39,
+   "muestra_ocio": 52312,
+   "gasto_medio_persona_ocio_eur": 1274.96,
+   "estancia_media_ocio_noches": 6.96,
+   "gasto_medio_diario_ocio_eur": 183.28,
+   "gasto_total_meur_var_pct": NaN,
+   "gasto_medio_persona_eur_var_pct": NaN,
+   "gasto_medio_diario_eur_var_pct": NaN,
+   "estancia_media_noches_var_pct": NaN
+  },
+  {
+   "region": "España",
+   "year": 2024,
+   "muestra": 63683,
+   "gasto_total_meur": 107104.89,
+   "gasto_medio_persona_eur": 1364.55,
+   "gasto_medio_diario_eur": 188.01,
+   "estancia_media_noches": 7.26,
+   "muestra_negocios": 4286,
+   "gasto_medio_persona_negocios_eur": 1437.13,
+   "estancia_media_negocios_noches": 5.74,
+   "gasto_medio_diario_negocios_eur": 250.52,
+   "muestra_ocio": 49833,
+   "gasto_medio_persona_ocio_eur": 1341.27,
+   "estancia_media_ocio_noches": 6.89,
+   "gasto_medio_diario_ocio_eur": 194.79,
+   "gasto_total_meur_var_pct": 18.3,
+   "gasto_medio_persona_eur_var_pct": 5.87,
+   "gasto_medio_diario_eur_var_pct": 5.85,
+   "estancia_media_noches_var_pct": 0.03
+  },
+  {
+   "region": "España",
+   "year": 2025,
+   "muestra": 65540,
+   "gasto_total_meur": 115277.38,
+   "gasto_medio_persona_eur": 1414.94,
+   "gasto_medio_diario_eur": 198.39,
+   "estancia_media_noches": 7.13,
+   "muestra_negocios": 4742,
+   "gasto_medio_persona_negocios_eur": 1502.17,
+   "estancia_media_negocios_noches": 5.78,
+   "gasto_medio_diario_negocios_eur": 259.78,
+   "muestra_ocio": 49561,
+   "gasto_medio_persona_ocio_eur": 1391.44,
+   "estancia_media_ocio_noches": 6.79,
+   "gasto_medio_diario_ocio_eur": 204.97,
+   "gasto_total_meur_var_pct": 7.63,
+   "gasto_medio_persona_eur_var_pct": 3.69,
+   "gasto_medio_diario_eur_var_pct": 5.52,
+   "estancia_media_noches_var_pct": -1.73
+  },
+  {
+   "region": "España",
+   "year": 2026,
+   "muestra": 62733,
+   "gasto_total_meur": 123689.94,
+   "gasto_medio_persona_eur": 1449.25,
+   "gasto_medio_diario_eur": 204.2,
+   "estancia_media_noches": 7.1,
+   "muestra_negocios": 4502,
+   "gasto_medio_persona_negocios_eur": 1575.26,
+   "estancia_media_negocios_noches": 6.07,
+   "gasto_medio_diario_negocios_eur": 259.65,
+   "muestra_ocio": 47364,
+   "gasto_medio_persona_ocio_eur": 1416.07,
+   "estancia_media_ocio_noches": 6.63,
+   "gasto_medio_diario_ocio_eur": 213.6,
+   "gasto_total_meur_var_pct": 7.3,
+   "gasto_medio_persona_eur_var_pct": 2.42,
+   "gasto_medio_diario_eur_var_pct": 2.93,
+   "estancia_media_noches_var_pct": -0.49
+  }
+ ]
+}
